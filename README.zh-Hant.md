@@ -1,8 +1,28 @@
-# Chinese Color Atlas - 免費樣本
+<div align="center">
 
-[English](README.md) | [简体中文](README.zh-Hans.md)
+<img src=".github/banner.png" alt="Chinese Color Atlas" width="100%" />
 
-來自 **Chinese Color Atlas** 的中國傳統色免費樣本與工作流資源。Chinese Color Atlas 是 Chroma Cathay 旗下專案。
+# Chinese Color Atlas · 中國傳統色
+
+**免費中國傳統色 Token —— CSS、Tailwind、設計 Token、Procreate、AI 提示詞與 Figma。**
+
+收錄 567 個中國傳統色的來源透明（source-aware）色彩參考，面向設計師與開發者。
+
+[![網站](https://img.shields.io/badge/網站-chinesecoloratlas.com-1A1A1A?style=flat-square)](https://chinesecoloratlas.com)
+[![免費樣本](https://img.shields.io/badge/免費樣本-下載-C23A2B?style=flat-square)](https://chinesecoloratlas.com/zh-Hant/resources/free)
+[![Figma](https://img.shields.io/badge/Figma-社群檔案-A259FF?style=flat-square)](https://www.figma.com/community/file/1637863774550903181)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+[![Chroma Cathay](https://img.shields.io/badge/工作室-Chroma%20Cathay-9E2916?style=flat-square)](https://chromacathay.com)
+
+[**網站**](https://chinesecoloratlas.com) · [**免費樣本**](https://chinesecoloratlas.com/zh-Hant/resources/free) · [**關於**](https://chinesecoloratlas.com/zh-Hant/about) · [**Chroma Cathay**](https://chromacathay.com)
+
+[English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
+
+</div>
+
+---
+
+來自 **Chinese Color Atlas** 的中國傳統色免費樣本與工作流資源。Chinese Color Atlas 是 [Chroma Cathay](https://chromacathay.com) 旗下專案。
 
 如果你想先在真實設計和開發流程中測試中國傳統色，再決定是否使用完整色譜，可以從這個倉庫開始。這裡包含 CSS 變數樣本、Tailwind 顏色、設計 Token、Procreate 色票、AI 提示詞，以及可複製的 Figma Community 檔案。
 

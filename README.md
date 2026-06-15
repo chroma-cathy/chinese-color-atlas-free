@@ -1,8 +1,28 @@
-# Chinese Color Atlas - Free Samples
+<div align="center">
 
-[简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md)
+<img src=".github/banner.png" alt="Chinese Color Atlas" width="100%" />
 
-Free Chinese traditional color samples and workflow resources from **Chinese Color Atlas**, a Chroma Cathay project.
+# Chinese Color Atlas · 中国传统色
+
+**Free Chinese traditional color tokens — CSS, Tailwind, design tokens, Procreate, AI prompts, and Figma.**
+
+A source-aware reference of 567 traditional Chinese colors for designers and developers.
+
+[![Website](https://img.shields.io/badge/Website-chinesecoloratlas.com-1A1A1A?style=flat-square)](https://chinesecoloratlas.com)
+[![Free samples](https://img.shields.io/badge/Free%20samples-Download-C23A2B?style=flat-square)](https://chinesecoloratlas.com/resources/free)
+[![Figma](https://img.shields.io/badge/Figma-Community%20file-A259FF?style=flat-square)](https://www.figma.com/community/file/1637863774550903181)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+[![Chroma Cathay](https://img.shields.io/badge/Studio-Chroma%20Cathay-9E2916?style=flat-square)](https://chromacathay.com)
+
+[**Website**](https://chinesecoloratlas.com) · [**Free samples**](https://chinesecoloratlas.com/resources/free) · [**About**](https://chinesecoloratlas.com/about) · [**Chroma Cathay**](https://chromacathay.com)
+
+[English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
+
+</div>
+
+---
+
+Free Chinese traditional color samples and workflow resources from **Chinese Color Atlas**, a [Chroma Cathay](https://chromacathay.com) project.
 
 Use this repository when you want to test Chinese traditional colors in real design and development workflows before using the complete atlas. It includes sample CSS variables, Tailwind colors, design tokens, Procreate swatches, AI prompts, and a duplicateable Figma Community file.
 
